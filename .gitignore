@@ -1,0 +1,13 @@
+.venv/
+venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+code-flow-*.pdf
+run.log
+*.log
+*.egg-info/
+dist/
+build/
+*.pdf
